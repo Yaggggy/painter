@@ -4,7 +4,7 @@ Welcome! This is a full-stack web application that allows you to re-imagine your
 
 You can upload a photo of any room, type a descriptive prompt (like "a cozy, minimalist room with light blue walls"), and the AI will generate a new version of your room based on your idea.
 
-## ⚠️ Performance Disclaimer: Patience is Key!
+## ⚠️ Performance Disclaimer: 
 
 This project is a demonstration and is hosted on a **free-tier CPU-only server** on Hugging Face Spaces.
 
